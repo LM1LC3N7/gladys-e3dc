@@ -127,3 +127,5 @@ de l'intégration gardent seulement une empreinte de 8 bits de ce qui a été
 refusé (pour savoir, après un redémarrage, si la configuration a changé) ;
 elle ne permet de confirmer aucun mot de passe et s'efface à la connexion
 réussie suivante.
+
+E3/DC et son logo sont des marques de HagerEnergy GmbH. Cette intégration est non officielle, sans lien avec HagerEnergy GmbH ni approuvée par HagerEnergy GmbH.

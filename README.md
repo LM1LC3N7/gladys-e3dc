@@ -62,3 +62,5 @@ decisions and what is left to check on a real system.
 ## License
 
 Apache-2.0, see [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+E3/DC and its logo are trademarks of HagerEnergy GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by HagerEnergy GmbH.

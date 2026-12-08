@@ -68,3 +68,5 @@ Rijndael specification (Daemen and Rijmen, "AES Proposal: Rijndael", the
 gladys-p1-monitor (through gladys-sonnen, `maxKw` as a parameter), and
 `src/daily.js` (the index built from a counter of the day) as it is from
 gladys-imeon, both Apache-2.0.
+
+E3/DC and its logo are trademarks of HagerEnergy GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by HagerEnergy GmbH.

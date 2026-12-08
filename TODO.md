@@ -153,3 +153,4 @@
   the PV strings (`PVI_REQ_*`), the emergency power state, read-only.
 - Keep the RSCP session open between reads (as pye3dc in Home Assistant), if
   a real system dislikes a log-in every 30 s.
+- 2026-12-08 — Logo: forbidden; https://www.e3dc.com/impressum/ : 'Alle auf unseren Seiten verwendeten Bilder, Fotos, Logos, Texte etc. unterliegen dem Copyright der HagerEnergy GmbH ... dürfen nicht bzw. nur nach Absprache weiter verwendet werden'; holder HagerEnergy GmbH read there and in the footer of https://www.e3dc.com.

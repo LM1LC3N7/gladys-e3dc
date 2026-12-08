@@ -116,3 +116,5 @@ status. While a log-in is refused, the data of the integration keeps only an
 8-bit fingerprint of what was refused (to know, after a restart, whether the
 configuration changed); it cannot confirm a password and is erased by the
 next successful log-in.
+
+E3/DC and its logo are trademarks of HagerEnergy GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by HagerEnergy GmbH.
